@@ -16,7 +16,6 @@ export default function Header() {
         <a href="/#destinations">Destinations</a>
         <a href="/#featured">Providers</a>
         <a href="/#why">Why Tourisfied</a>
-        <a href="/#join" className="btn btn-small">Join as provider</a>
       </div>
     </nav>
   )

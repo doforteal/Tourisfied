@@ -16,7 +16,6 @@ export default function Footer() {
         </div>
         <div>
           <h4>Providers</h4>
-          <a href="/#join">Join Tourisfied</a>
           <Link to="/admin">Admin</Link>
         </div>
       </div>

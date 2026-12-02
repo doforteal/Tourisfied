@@ -101,11 +101,6 @@ export default function Homepage() {
         </div>
       </section>
 
-      <section className="cta" id="join">
-        <h2>Run a local tour business?</h2>
-        <p>Join Tourisfied and reach travellers who are looking for authentic, trusted experiences.</p>
-        <a className="btn btn-light" href="mailto:info@tourisfied.com?subject=Join%20Tourisfied">Apply to join</a>
-      </section>
     </>
   )
 }

@@ -29,7 +29,7 @@ export default function CityPage() {
           {list.map(p => <ProviderCard key={p.name} p={p} />)}
         </div>
         {list.length === 0 && (
-          <p className="empty">We’re still vetting providers in {name}. <a href="/#join">Are you one?</a></p>
+          <p className="empty">We’re still vetting providers in {name}.</p>
         )}
       </section>
     </>
