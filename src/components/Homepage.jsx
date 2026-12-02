@@ -17,8 +17,8 @@ export default function Homepage() {
   const matches = useMemo(() => {
     const s = q.trim().toLowerCase()
     if (!s) return []
-    const c = cities.filter(x => x.name.toLowerCase().includes(s)).map(x => ({ label: x.name, sub: x.country, to: '/city/' + x.name }))
-    const p = providers.filter(x => x.name.toLowerCase().includes(s)).map(x => ({ label: x.name, sub: x.city, to: '/city/' + x.city.split(' ')[0] }))
+    const c = cities.filter(x => x.name.toLowerCase().includes(s) || x.label.toLowerCase().includes(s)).map(x => ({ label: x.label, sub: x.country, to: '/city/' + x.name }))
+    const p = providers.filter(x => x.name.toLowerCase().includes(s)).map(x => ({ label: x.name, sub: x.city, to: '/city/' + x.cityKey }))
     return [...c, ...p].slice(0, 5)
   }, [q])
 
@@ -63,11 +63,11 @@ export default function Homepage() {
         <div className="cities">
           {cities.map(c => (
             <Link key={c.name} to={'/city/' + c.name} className="city-card">
-              <img src={'/assets/' + c.name.toLowerCase() + '.jpg'} alt={c.name} loading="lazy" />
+              <img src={'/assets/' + c.name.toLowerCase() + '.jpg'} alt={c.label} loading="lazy" />
               <div className="city-shade" />
               <div className="city-info">
                 <span className="city-country">{c.country}</span>
-                <h3>{c.name}</h3>
+                <h3>{c.label}</h3>
                 <p>{c.blurb}</p>
               </div>
             </Link>

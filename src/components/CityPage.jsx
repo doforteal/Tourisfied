@@ -7,12 +7,12 @@ import ProviderCard from './ProviderCard'
 export default function CityPage() {
   const { city } = useParams()
   const info = cities.find(c => c.name.toLowerCase() === city.toLowerCase())
-  const name = info ? info.name : city
-  const list = providers.filter(p => p.city.toLowerCase().includes(city.toLowerCase()))
+  const name = info ? info.label : city
+  const list = providers.filter(p => p.cityKey.toLowerCase() === city.toLowerCase())
 
   return (
     <>
-      <header className="page-hero" style={{ backgroundImage: `url(/assets/${name.toLowerCase()}.jpg)` }}>
+      <header className="page-hero" style={{ backgroundImage: `url(/assets/${city.toLowerCase()}.jpg)` }}>
         <div className="hero-overlay" />
         <div className="hero-inner">
           <Link to="/" className="back">← All destinations</Link>

@@ -12,7 +12,7 @@ export default function Footer() {
         </div>
         <div>
           <h4>Destinations</h4>
-          {cities.map(c => <Link key={c.name} to={'/city/' + c.name}>{c.name}</Link>)}
+          {cities.map(c => <Link key={c.name} to={'/city/' + c.name}>{c.label}</Link>)}
         </div>
         <div>
           <h4>Providers</h4>
