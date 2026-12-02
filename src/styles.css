@@ -1,6 +1,6 @@
 :root{
-  --ink:#0f1b2d; --muted:#5b6678; --bg:#fbf9f5; --alt:#f2ede4; --card:#fff;
-  --brand:#0e6b73; --brand-dark:#0a4f55; --accent:#e0a63a; --radius:16px;
+  --ink:#f3efe6; --muted:#a9b0bd; --bg:#0b0f17; --alt:#111826; --card:#161e2e;
+  --brand:#d4af37; --brand-dark:#8f741b; --accent:#d4af37; --radius:16px;
   --shadow:0 10px 30px rgba(15,27,45,.08);
 }
 *{ box-sizing:border-box }
@@ -108,3 +108,19 @@ h1,h2,h3{ font-family:'Playfair Display',Georgia,serif; line-height:1.15; margin
   .search{ border-radius:20px; flex-direction:column }
   .search .btn{ width:100% }
 }
+
+/* Theme B — Lusso Notte */
+.hero-overlay{ background:linear-gradient(180deg,rgba(0,0,0,.6),rgba(0,0,0,.85)) }
+.hero,.page-hero{ background-color:#05080d }
+.btn,.btn:hover,.btn-small{ color:#0b0f17 !important }
+.perk-icon{ color:#0b0f17 }
+.badge{ background:#0b0f17; color:#d4af37 }
+.nav-solid{ background:rgba(5,8,13,.95) }
+.site-footer{ background:#05080d }
+.search{ background:#161e2e }
+.search input{ background:transparent; color:#f3efe6 }
+.suggest{ background:#161e2e }
+.suggest a{ color:#f3efe6 }
+.suggest a:hover{ background:#1f2a3f }
+.provider-card:hover{ box-shadow:0 18px 40px rgba(212,175,55,.15) }
+.admin input{ background:#161e2e; color:#f3efe6; border-color:#2a3550 }
